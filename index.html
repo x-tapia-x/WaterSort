@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interfaz de Water Sort.">
+    <title>Water Sort</title>
+    <meta name="theme-color" content="#f7f8fa">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="app">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Water Sort, inicio">
+                <span class="brand-icon" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </span>
+                <span>water<span class="brand-light">sort</span></span>
+            </a>
+            <span class="topbar-label">PUZZLE GAME</span>
+        </header>
+
+        <section class="game-shell" aria-labelledby="page-title">
+            <div class="intro">
+                <div>
+                    <p class="eyebrow">JUEGO DE LÓGICA</p>
+                    <h1 id="page-title">Water Sort</h1>
+                    <p class="subtitle">Ordena los colores hasta reunir cada uno en su tubo.</p>
+                </div>
+                <div class="level-pill"><span class="status-dot"></span> Partida de ejemplo</div>
+            </div>
+
+            <section class="controls" aria-label="Configuración de partida">
+                <div class="difficulty">
+                    <span class="control-label">DIFICULTAD</span>
+                    <div class="difficulty-options">
+                        <span class="difficulty-option active">Fácil</span>
+                        <span class="difficulty-option">Normal</span>
+                        <span class="difficulty-option">Difícil</span>
+                    </div>
+                </div>
+                <div class="stats" aria-label="Estadísticas">
+                    <div class="stat">
+                        <span class="stat-label">MOVIMIENTOS</span>
+                        <strong>12</strong>
+                    </div>
+                    <span class="stat-divider"></span>
+                    <div class="stat">
+                        <span class="stat-label">TIEMPO</span>
+                        <strong>00:48</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="board-card" aria-label="Tablero de tubos">
+                <div class="board-heading">
+                    <div>
+                        <h2>Tablero</h2>
+                        <p>Selecciona los tubos para ordenar los líquidos.</p>
+                    </div>
+                    <span class="tube-count">5 TUBOS</span>
+                </div>
+
+                <div class="board">
+                    <div class="tube-column">
+                        <div class="tube">
+                            <span class="liquid blue"></span>
+                            <span class="liquid pink"></span>
+                            <span class="liquid yellow"></span>
+                            <span class="liquid green"></span>
+                            <span class="liquid purple"></span>
+                        </div>
+                        <span class="tube-number">01</span>
+                    </div>
+                    <div class="tube-column">
+                        <div class="tube">
+                            <span class="liquid orange"></span>
+                            <span class="liquid blue"></span>
+                            <span class="liquid green"></span>
+                            <span class="liquid pink"></span>
+                        </div>
+                        <span class="tube-number">02</span>
+                    </div>
+                    <div class="tube-column">
+                        <div class="tube">
+                            <span class="liquid pink"></span>
+                            <span class="liquid green"></span>
+                            <span class="liquid blue"></span>
+                            <span class="liquid yellow"></span>
+                        </div>
+                        <span class="tube-number">03</span>
+                    </div>
+                    <div class="tube-column">
+                        <div class="tube">
+                            <span class="liquid green"></span>
+                            <span class="liquid yellow"></span>
+                            <span class="liquid purple"></span>
+                            <span class="liquid blue"></span>
+                        </div>
+                        <span class="tube-number">04</span>
+                    </div>
+                    <div class="tube-column">
+                        <div class="tube tube-empty"></div>
+                        <span class="tube-number">05</span>
+                    </div>
+                </div>
+
+                <div class="board-footer">
+                    <span><span class="hint-dot"></span> Ejemplo visual del tablero</span>
+                    <span>Capacidad por tubo: 4 unidades</span>
+                </div>
+            </section>
+
+            <footer class="game-footer">
+                <p>Un color por tubo. Piensa cada movimiento.</p>
+                <span class="footer-mark">WATER SORT <span>·</span> 01</span>
+            </footer>
+        </section>
+
+        <!-- Modal de resultado: oculto inicialmente; tu JavaScript podrá mostrarlo al terminar la partida. -->
+        <section class="result-overlay" id="result-modal" aria-labelledby="result-title"
+                 aria-describedby="result-description" aria-hidden="true" hidden>
+            <div class="result-card" role="dialog" aria-modal="true">
+                <div class="result-icon result-icon-win" aria-hidden="true">✓</div>
+                <p class="result-eyebrow">PARTIDA FINALIZADA</p>
+                <h2 id="result-title">¡Bien hecho!</h2>
+                <p class="result-description" id="result-description">
+                    Has conseguido ordenar todos los colores.
+                </p>
+
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span>MOVIMIENTOS</span>
+                        <strong>24</strong>
+                    </div>
+                    <div class="result-stat">
+                        <span>TIEMPO</span>
+                        <strong>02:18</strong>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="button button-primary" type="button">Volver a jugar</button>
+                    <button class="button button-secondary" type="button">Volver al menú</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
